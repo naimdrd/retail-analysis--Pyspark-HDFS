@@ -1,0 +1,36 @@
+﻿# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Données lourdes / générées
+data/raw/
+data/processed/
+data/outputs/
+data/stream/input/
+data/stream/output/
+data/stream/checkpoint/
+
+# Spark / Hadoop
+*.crc
+_SUCCESS
+.checkpoint/
+metastore_db/
+derby.log
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+
+# LaTeX
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.log
+*.out
+*.run.xml
+*.toc
+*.synctex.gz
